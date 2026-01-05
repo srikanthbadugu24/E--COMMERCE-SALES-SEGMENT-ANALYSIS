@@ -1,0 +1,1001 @@
+ProductID,ProductName,Category
+1,Product_1,Clothing
+2,Product_2,Cosmetics
+3,Product_3,Stationery
+4,Product_4,Electronics
+5,Product_5,Clothing
+6,Product_6,Electronics
+7,Product_7,Electronics
+8,Product_8,Clothing
+9,Product_9,Electronics
+10,Product_10,Home Appliances
+11,Product_11,Home Appliances
+12,Product_12,Cosmetics
+13,Product_13,Home Appliances
+14,Product_14,Electronics
+15,Product_15,Cosmetics
+16,Product_16,Clothing
+17,Product_17,Electronics
+18,Product_18,Home Appliances
+19,Product_19,Stationery
+20,Product_20,Clothing
+21,Product_21,Electronics
+22,Product_22,Clothing
+23,Product_23,Clothing
+24,Product_24,Clothing
+25,Product_25,Cosmetics
+26,Product_26,Electronics
+27,Product_27,Stationery
+28,Product_28,Clothing
+29,Product_29,Electronics
+30,Product_30,Electronics
+31,Product_31,Stationery
+32,Product_32,Home Appliances
+33,Product_33,Cosmetics
+34,Product_34,Cosmetics
+35,Product_35,Electronics
+36,Product_36,Stationery
+37,Product_37,Cosmetics
+38,Product_38,Home Appliances
+39,Product_39,Electronics
+40,Product_40,Cosmetics
+41,Product_41,Cosmetics
+42,Product_42,Electronics
+43,Product_43,Clothing
+44,Product_44,Cosmetics
+45,Product_45,Cosmetics
+46,Product_46,Cosmetics
+47,Product_47,Home Appliances
+48,Product_48,Cosmetics
+49,Product_49,Cosmetics
+50,Product_50,Home Appliances
+51,Product_51,Cosmetics
+52,Product_52,Stationery
+53,Product_53,Stationery
+54,Product_54,Cosmetics
+55,Product_55,Stationery
+56,Product_56,Cosmetics
+57,Product_57,Home Appliances
+58,Product_58,Stationery
+59,Product_59,Home Appliances
+60,Product_60,Clothing
+61,Product_61,Clothing
+62,Product_62,Stationery
+63,Product_63,Cosmetics
+64,Product_64,Cosmetics
+65,Product_65,Electronics
+66,Product_66,Clothing
+67,Product_67,Electronics
+68,Product_68,Electronics
+69,Product_69,Electronics
+70,Product_70,Clothing
+71,Product_71,Cosmetics
+72,Product_72,Electronics
+73,Product_73,Stationery
+74,Product_74,Clothing
+75,Product_75,Stationery
+76,Product_76,Cosmetics
+77,Product_77,Stationery
+78,Product_78,Cosmetics
+79,Product_79,Clothing
+80,Product_80,Electronics
+81,Product_81,Clothing
+82,Product_82,Cosmetics
+83,Product_83,Clothing
+84,Product_84,Cosmetics
+85,Product_85,Electronics
+86,Product_86,Stationery
+87,Product_87,Stationery
+88,Product_88,Electronics
+89,Product_89,Clothing
+90,Product_90,Electronics
+91,Product_91,Clothing
+92,Product_92,Stationery
+93,Product_93,Clothing
+94,Product_94,Stationery
+95,Product_95,Electronics
+96,Product_96,Stationery
+97,Product_97,Home Appliances
+98,Product_98,Cosmetics
+99,Product_99,Cosmetics
+100,Product_100,Clothing
+101,Product_101,Electronics
+102,Product_102,Clothing
+103,Product_103,Cosmetics
+104,Product_104,Cosmetics
+105,Product_105,Electronics
+106,Product_106,Clothing
+107,Product_107,Cosmetics
+108,Product_108,Cosmetics
+109,Product_109,Cosmetics
+110,Product_110,Stationery
+111,Product_111,Electronics
+112,Product_112,Clothing
+113,Product_113,Stationery
+114,Product_114,Home Appliances
+115,Product_115,Stationery
+116,Product_116,Cosmetics
+117,Product_117,Clothing
+118,Product_118,Cosmetics
+119,Product_119,Electronics
+120,Product_120,Cosmetics
+121,Product_121,Electronics
+122,Product_122,Cosmetics
+123,Product_123,Cosmetics
+124,Product_124,Home Appliances
+125,Product_125,Electronics
+126,Product_126,Home Appliances
+127,Product_127,Home Appliances
+128,Product_128,Clothing
+129,Product_129,Home Appliances
+130,Product_130,Electronics
+131,Product_131,Cosmetics
+132,Product_132,Home Appliances
+133,Product_133,Stationery
+134,Product_134,Home Appliances
+135,Product_135,Stationery
+136,Product_136,Stationery
+137,Product_137,Stationery
+138,Product_138,Cosmetics
+139,Product_139,Stationery
+140,Product_140,Clothing
+141,Product_141,Electronics
+142,Product_142,Cosmetics
+143,Product_143,Electronics
+144,Product_144,Stationery
+145,Product_145,Home Appliances
+146,Product_146,Clothing
+147,Product_147,Electronics
+148,Product_148,Stationery
+149,Product_149,Electronics
+150,Product_150,Clothing
+151,Product_151,Clothing
+152,Product_152,Home Appliances
+153,Product_153,Clothing
+154,Product_154,Home Appliances
+155,Product_155,Stationery
+156,Product_156,Stationery
+157,Product_157,Home Appliances
+158,Product_158,Cosmetics
+159,Product_159,Clothing
+160,Product_160,Stationery
+161,Product_161,Clothing
+162,Product_162,Cosmetics
+163,Product_163,Electronics
+164,Product_164,Home Appliances
+165,Product_165,Cosmetics
+166,Product_166,Electronics
+167,Product_167,Home Appliances
+168,Product_168,Cosmetics
+169,Product_169,Clothing
+170,Product_170,Home Appliances
+171,Product_171,Clothing
+172,Product_172,Stationery
+173,Product_173,Cosmetics
+174,Product_174,Electronics
+175,Product_175,Clothing
+176,Product_176,Cosmetics
+177,Product_177,Electronics
+178,Product_178,Home Appliances
+179,Product_179,Home Appliances
+180,Product_180,Clothing
+181,Product_181,Home Appliances
+182,Product_182,Electronics
+183,Product_183,Home Appliances
+184,Product_184,Clothing
+185,Product_185,Home Appliances
+186,Product_186,Clothing
+187,Product_187,Clothing
+188,Product_188,Home Appliances
+189,Product_189,Electronics
+190,Product_190,Home Appliances
+191,Product_191,Cosmetics
+192,Product_192,Electronics
+193,Product_193,Electronics
+194,Product_194,Cosmetics
+195,Product_195,Home Appliances
+196,Product_196,Clothing
+197,Product_197,Home Appliances
+198,Product_198,Electronics
+199,Product_199,Home Appliances
+200,Product_200,Cosmetics
+201,Product_201,Stationery
+202,Product_202,Home Appliances
+203,Product_203,Clothing
+204,Product_204,Home Appliances
+205,Product_205,Cosmetics
+206,Product_206,Cosmetics
+207,Product_207,Stationery
+208,Product_208,Cosmetics
+209,Product_209,Stationery
+210,Product_210,Cosmetics
+211,Product_211,Home Appliances
+212,Product_212,Stationery
+213,Product_213,Home Appliances
+214,Product_214,Clothing
+215,Product_215,Stationery
+216,Product_216,Home Appliances
+217,Product_217,Electronics
+218,Product_218,Home Appliances
+219,Product_219,Home Appliances
+220,Product_220,Clothing
+221,Product_221,Home Appliances
+222,Product_222,Clothing
+223,Product_223,Cosmetics
+224,Product_224,Clothing
+225,Product_225,Clothing
+226,Product_226,Clothing
+227,Product_227,Electronics
+228,Product_228,Home Appliances
+229,Product_229,Clothing
+230,Product_230,Home Appliances
+231,Product_231,Stationery
+232,Product_232,Home Appliances
+233,Product_233,Home Appliances
+234,Product_234,Stationery
+235,Product_235,Stationery
+236,Product_236,Clothing
+237,Product_237,Electronics
+238,Product_238,Clothing
+239,Product_239,Clothing
+240,Product_240,Home Appliances
+241,Product_241,Electronics
+242,Product_242,Stationery
+243,Product_243,Clothing
+244,Product_244,Stationery
+245,Product_245,Stationery
+246,Product_246,Electronics
+247,Product_247,Home Appliances
+248,Product_248,Clothing
+249,Product_249,Clothing
+250,Product_250,Electronics
+251,Product_251,Cosmetics
+252,Product_252,Electronics
+253,Product_253,Cosmetics
+254,Product_254,Electronics
+255,Product_255,Home Appliances
+256,Product_256,Electronics
+257,Product_257,Stationery
+258,Product_258,Clothing
+259,Product_259,Stationery
+260,Product_260,Home Appliances
+261,Product_261,Cosmetics
+262,Product_262,Home Appliances
+263,Product_263,Cosmetics
+264,Product_264,Home Appliances
+265,Product_265,Stationery
+266,Product_266,Cosmetics
+267,Product_267,Home Appliances
+268,Product_268,Cosmetics
+269,Product_269,Clothing
+270,Product_270,Clothing
+271,Product_271,Clothing
+272,Product_272,Stationery
+273,Product_273,Clothing
+274,Product_274,Stationery
+275,Product_275,Stationery
+276,Product_276,Electronics
+277,Product_277,Clothing
+278,Product_278,Stationery
+279,Product_279,Electronics
+280,Product_280,Cosmetics
+281,Product_281,Cosmetics
+282,Product_282,Cosmetics
+283,Product_283,Electronics
+284,Product_284,Clothing
+285,Product_285,Electronics
+286,Product_286,Cosmetics
+287,Product_287,Cosmetics
+288,Product_288,Stationery
+289,Product_289,Clothing
+290,Product_290,Stationery
+291,Product_291,Cosmetics
+292,Product_292,Cosmetics
+293,Product_293,Cosmetics
+294,Product_294,Stationery
+295,Product_295,Cosmetics
+296,Product_296,Electronics
+297,Product_297,Electronics
+298,Product_298,Home Appliances
+299,Product_299,Cosmetics
+300,Product_300,Stationery
+301,Product_301,Electronics
+302,Product_302,Cosmetics
+303,Product_303,Cosmetics
+304,Product_304,Cosmetics
+305,Product_305,Home Appliances
+306,Product_306,Electronics
+307,Product_307,Stationery
+308,Product_308,Home Appliances
+309,Product_309,Electronics
+310,Product_310,Electronics
+311,Product_311,Clothing
+312,Product_312,Home Appliances
+313,Product_313,Clothing
+314,Product_314,Stationery
+315,Product_315,Electronics
+316,Product_316,Clothing
+317,Product_317,Clothing
+318,Product_318,Stationery
+319,Product_319,Home Appliances
+320,Product_320,Cosmetics
+321,Product_321,Cosmetics
+322,Product_322,Stationery
+323,Product_323,Stationery
+324,Product_324,Clothing
+325,Product_325,Cosmetics
+326,Product_326,Home Appliances
+327,Product_327,Electronics
+328,Product_328,Stationery
+329,Product_329,Electronics
+330,Product_330,Home Appliances
+331,Product_331,Stationery
+332,Product_332,Electronics
+333,Product_333,Home Appliances
+334,Product_334,Home Appliances
+335,Product_335,Clothing
+336,Product_336,Home Appliances
+337,Product_337,Stationery
+338,Product_338,Cosmetics
+339,Product_339,Cosmetics
+340,Product_340,Clothing
+341,Product_341,Electronics
+342,Product_342,Cosmetics
+343,Product_343,Clothing
+344,Product_344,Home Appliances
+345,Product_345,Home Appliances
+346,Product_346,Cosmetics
+347,Product_347,Stationery
+348,Product_348,Cosmetics
+349,Product_349,Stationery
+350,Product_350,Cosmetics
+351,Product_351,Electronics
+352,Product_352,Cosmetics
+353,Product_353,Clothing
+354,Product_354,Stationery
+355,Product_355,Electronics
+356,Product_356,Electronics
+357,Product_357,Clothing
+358,Product_358,Clothing
+359,Product_359,Electronics
+360,Product_360,Stationery
+361,Product_361,Stationery
+362,Product_362,Stationery
+363,Product_363,Home Appliances
+364,Product_364,Electronics
+365,Product_365,Stationery
+366,Product_366,Home Appliances
+367,Product_367,Cosmetics
+368,Product_368,Cosmetics
+369,Product_369,Electronics
+370,Product_370,Cosmetics
+371,Product_371,Stationery
+372,Product_372,Home Appliances
+373,Product_373,Clothing
+374,Product_374,Home Appliances
+375,Product_375,Cosmetics
+376,Product_376,Cosmetics
+377,Product_377,Electronics
+378,Product_378,Cosmetics
+379,Product_379,Cosmetics
+380,Product_380,Clothing
+381,Product_381,Home Appliances
+382,Product_382,Home Appliances
+383,Product_383,Stationery
+384,Product_384,Home Appliances
+385,Product_385,Home Appliances
+386,Product_386,Home Appliances
+387,Product_387,Electronics
+388,Product_388,Stationery
+389,Product_389,Electronics
+390,Product_390,Electronics
+391,Product_391,Home Appliances
+392,Product_392,Electronics
+393,Product_393,Clothing
+394,Product_394,Clothing
+395,Product_395,Cosmetics
+396,Product_396,Electronics
+397,Product_397,Electronics
+398,Product_398,Electronics
+399,Product_399,Cosmetics
+400,Product_400,Clothing
+401,Product_401,Electronics
+402,Product_402,Clothing
+403,Product_403,Electronics
+404,Product_404,Stationery
+405,Product_405,Home Appliances
+406,Product_406,Cosmetics
+407,Product_407,Home Appliances
+408,Product_408,Clothing
+409,Product_409,Clothing
+410,Product_410,Home Appliances
+411,Product_411,Stationery
+412,Product_412,Clothing
+413,Product_413,Cosmetics
+414,Product_414,Stationery
+415,Product_415,Home Appliances
+416,Product_416,Stationery
+417,Product_417,Clothing
+418,Product_418,Clothing
+419,Product_419,Stationery
+420,Product_420,Home Appliances
+421,Product_421,Electronics
+422,Product_422,Cosmetics
+423,Product_423,Home Appliances
+424,Product_424,Stationery
+425,Product_425,Cosmetics
+426,Product_426,Electronics
+427,Product_427,Cosmetics
+428,Product_428,Electronics
+429,Product_429,Stationery
+430,Product_430,Stationery
+431,Product_431,Clothing
+432,Product_432,Electronics
+433,Product_433,Cosmetics
+434,Product_434,Cosmetics
+435,Product_435,Home Appliances
+436,Product_436,Cosmetics
+437,Product_437,Cosmetics
+438,Product_438,Home Appliances
+439,Product_439,Clothing
+440,Product_440,Electronics
+441,Product_441,Cosmetics
+442,Product_442,Stationery
+443,Product_443,Electronics
+444,Product_444,Cosmetics
+445,Product_445,Cosmetics
+446,Product_446,Home Appliances
+447,Product_447,Cosmetics
+448,Product_448,Electronics
+449,Product_449,Stationery
+450,Product_450,Cosmetics
+451,Product_451,Cosmetics
+452,Product_452,Home Appliances
+453,Product_453,Electronics
+454,Product_454,Electronics
+455,Product_455,Stationery
+456,Product_456,Clothing
+457,Product_457,Stationery
+458,Product_458,Cosmetics
+459,Product_459,Cosmetics
+460,Product_460,Stationery
+461,Product_461,Stationery
+462,Product_462,Clothing
+463,Product_463,Electronics
+464,Product_464,Cosmetics
+465,Product_465,Electronics
+466,Product_466,Clothing
+467,Product_467,Stationery
+468,Product_468,Stationery
+469,Product_469,Cosmetics
+470,Product_470,Clothing
+471,Product_471,Cosmetics
+472,Product_472,Clothing
+473,Product_473,Stationery
+474,Product_474,Electronics
+475,Product_475,Clothing
+476,Product_476,Stationery
+477,Product_477,Electronics
+478,Product_478,Stationery
+479,Product_479,Clothing
+480,Product_480,Electronics
+481,Product_481,Stationery
+482,Product_482,Cosmetics
+483,Product_483,Clothing
+484,Product_484,Cosmetics
+485,Product_485,Home Appliances
+486,Product_486,Cosmetics
+487,Product_487,Electronics
+488,Product_488,Home Appliances
+489,Product_489,Electronics
+490,Product_490,Electronics
+491,Product_491,Cosmetics
+492,Product_492,Clothing
+493,Product_493,Home Appliances
+494,Product_494,Stationery
+495,Product_495,Electronics
+496,Product_496,Electronics
+497,Product_497,Stationery
+498,Product_498,Stationery
+499,Product_499,Home Appliances
+500,Product_500,Stationery
+501,Product_501,Stationery
+502,Product_502,Cosmetics
+503,Product_503,Electronics
+504,Product_504,Home Appliances
+505,Product_505,Clothing
+506,Product_506,Cosmetics
+507,Product_507,Clothing
+508,Product_508,Home Appliances
+509,Product_509,Home Appliances
+510,Product_510,Stationery
+511,Product_511,Electronics
+512,Product_512,Electronics
+513,Product_513,Cosmetics
+514,Product_514,Electronics
+515,Product_515,Clothing
+516,Product_516,Cosmetics
+517,Product_517,Clothing
+518,Product_518,Home Appliances
+519,Product_519,Electronics
+520,Product_520,Stationery
+521,Product_521,Electronics
+522,Product_522,Clothing
+523,Product_523,Clothing
+524,Product_524,Cosmetics
+525,Product_525,Cosmetics
+526,Product_526,Electronics
+527,Product_527,Clothing
+528,Product_528,Home Appliances
+529,Product_529,Electronics
+530,Product_530,Cosmetics
+531,Product_531,Electronics
+532,Product_532,Cosmetics
+533,Product_533,Home Appliances
+534,Product_534,Electronics
+535,Product_535,Cosmetics
+536,Product_536,Home Appliances
+537,Product_537,Electronics
+538,Product_538,Stationery
+539,Product_539,Home Appliances
+540,Product_540,Clothing
+541,Product_541,Home Appliances
+542,Product_542,Cosmetics
+543,Product_543,Home Appliances
+544,Product_544,Clothing
+545,Product_545,Electronics
+546,Product_546,Electronics
+547,Product_547,Home Appliances
+548,Product_548,Home Appliances
+549,Product_549,Cosmetics
+550,Product_550,Electronics
+551,Product_551,Stationery
+552,Product_552,Home Appliances
+553,Product_553,Electronics
+554,Product_554,Electronics
+555,Product_555,Electronics
+556,Product_556,Clothing
+557,Product_557,Electronics
+558,Product_558,Cosmetics
+559,Product_559,Home Appliances
+560,Product_560,Clothing
+561,Product_561,Cosmetics
+562,Product_562,Home Appliances
+563,Product_563,Electronics
+564,Product_564,Home Appliances
+565,Product_565,Stationery
+566,Product_566,Cosmetics
+567,Product_567,Stationery
+568,Product_568,Cosmetics
+569,Product_569,Home Appliances
+570,Product_570,Electronics
+571,Product_571,Cosmetics
+572,Product_572,Cosmetics
+573,Product_573,Stationery
+574,Product_574,Stationery
+575,Product_575,Cosmetics
+576,Product_576,Cosmetics
+577,Product_577,Cosmetics
+578,Product_578,Cosmetics
+579,Product_579,Cosmetics
+580,Product_580,Cosmetics
+581,Product_581,Cosmetics
+582,Product_582,Clothing
+583,Product_583,Cosmetics
+584,Product_584,Home Appliances
+585,Product_585,Electronics
+586,Product_586,Stationery
+587,Product_587,Electronics
+588,Product_588,Electronics
+589,Product_589,Electronics
+590,Product_590,Home Appliances
+591,Product_591,Clothing
+592,Product_592,Stationery
+593,Product_593,Home Appliances
+594,Product_594,Cosmetics
+595,Product_595,Cosmetics
+596,Product_596,Cosmetics
+597,Product_597,Clothing
+598,Product_598,Clothing
+599,Product_599,Clothing
+600,Product_600,Stationery
+601,Product_601,Home Appliances
+602,Product_602,Electronics
+603,Product_603,Cosmetics
+604,Product_604,Cosmetics
+605,Product_605,Cosmetics
+606,Product_606,Cosmetics
+607,Product_607,Home Appliances
+608,Product_608,Electronics
+609,Product_609,Home Appliances
+610,Product_610,Electronics
+611,Product_611,Cosmetics
+612,Product_612,Home Appliances
+613,Product_613,Stationery
+614,Product_614,Electronics
+615,Product_615,Stationery
+616,Product_616,Stationery
+617,Product_617,Home Appliances
+618,Product_618,Stationery
+619,Product_619,Electronics
+620,Product_620,Home Appliances
+621,Product_621,Cosmetics
+622,Product_622,Home Appliances
+623,Product_623,Cosmetics
+624,Product_624,Cosmetics
+625,Product_625,Cosmetics
+626,Product_626,Electronics
+627,Product_627,Cosmetics
+628,Product_628,Home Appliances
+629,Product_629,Clothing
+630,Product_630,Clothing
+631,Product_631,Electronics
+632,Product_632,Home Appliances
+633,Product_633,Cosmetics
+634,Product_634,Home Appliances
+635,Product_635,Home Appliances
+636,Product_636,Clothing
+637,Product_637,Clothing
+638,Product_638,Clothing
+639,Product_639,Clothing
+640,Product_640,Clothing
+641,Product_641,Cosmetics
+642,Product_642,Cosmetics
+643,Product_643,Electronics
+644,Product_644,Electronics
+645,Product_645,Home Appliances
+646,Product_646,Cosmetics
+647,Product_647,Clothing
+648,Product_648,Clothing
+649,Product_649,Electronics
+650,Product_650,Home Appliances
+651,Product_651,Stationery
+652,Product_652,Home Appliances
+653,Product_653,Stationery
+654,Product_654,Electronics
+655,Product_655,Electronics
+656,Product_656,Home Appliances
+657,Product_657,Clothing
+658,Product_658,Electronics
+659,Product_659,Electronics
+660,Product_660,Electronics
+661,Product_661,Stationery
+662,Product_662,Home Appliances
+663,Product_663,Clothing
+664,Product_664,Stationery
+665,Product_665,Cosmetics
+666,Product_666,Electronics
+667,Product_667,Stationery
+668,Product_668,Cosmetics
+669,Product_669,Stationery
+670,Product_670,Clothing
+671,Product_671,Stationery
+672,Product_672,Cosmetics
+673,Product_673,Clothing
+674,Product_674,Cosmetics
+675,Product_675,Electronics
+676,Product_676,Cosmetics
+677,Product_677,Clothing
+678,Product_678,Stationery
+679,Product_679,Cosmetics
+680,Product_680,Clothing
+681,Product_681,Clothing
+682,Product_682,Home Appliances
+683,Product_683,Clothing
+684,Product_684,Stationery
+685,Product_685,Cosmetics
+686,Product_686,Electronics
+687,Product_687,Stationery
+688,Product_688,Stationery
+689,Product_689,Electronics
+690,Product_690,Stationery
+691,Product_691,Stationery
+692,Product_692,Cosmetics
+693,Product_693,Cosmetics
+694,Product_694,Home Appliances
+695,Product_695,Stationery
+696,Product_696,Home Appliances
+697,Product_697,Cosmetics
+698,Product_698,Electronics
+699,Product_699,Cosmetics
+700,Product_700,Home Appliances
+701,Product_701,Clothing
+702,Product_702,Clothing
+703,Product_703,Stationery
+704,Product_704,Stationery
+705,Product_705,Stationery
+706,Product_706,Cosmetics
+707,Product_707,Clothing
+708,Product_708,Home Appliances
+709,Product_709,Clothing
+710,Product_710,Electronics
+711,Product_711,Electronics
+712,Product_712,Stationery
+713,Product_713,Electronics
+714,Product_714,Clothing
+715,Product_715,Electronics
+716,Product_716,Clothing
+717,Product_717,Clothing
+718,Product_718,Stationery
+719,Product_719,Home Appliances
+720,Product_720,Home Appliances
+721,Product_721,Electronics
+722,Product_722,Stationery
+723,Product_723,Home Appliances
+724,Product_724,Cosmetics
+725,Product_725,Electronics
+726,Product_726,Stationery
+727,Product_727,Home Appliances
+728,Product_728,Electronics
+729,Product_729,Electronics
+730,Product_730,Stationery
+731,Product_731,Electronics
+732,Product_732,Cosmetics
+733,Product_733,Cosmetics
+734,Product_734,Electronics
+735,Product_735,Electronics
+736,Product_736,Electronics
+737,Product_737,Clothing
+738,Product_738,Stationery
+739,Product_739,Clothing
+740,Product_740,Electronics
+741,Product_741,Home Appliances
+742,Product_742,Cosmetics
+743,Product_743,Stationery
+744,Product_744,Home Appliances
+745,Product_745,Stationery
+746,Product_746,Stationery
+747,Product_747,Electronics
+748,Product_748,Clothing
+749,Product_749,Electronics
+750,Product_750,Electronics
+751,Product_751,Stationery
+752,Product_752,Stationery
+753,Product_753,Stationery
+754,Product_754,Home Appliances
+755,Product_755,Cosmetics
+756,Product_756,Cosmetics
+757,Product_757,Electronics
+758,Product_758,Stationery
+759,Product_759,Electronics
+760,Product_760,Stationery
+761,Product_761,Cosmetics
+762,Product_762,Cosmetics
+763,Product_763,Stationery
+764,Product_764,Stationery
+765,Product_765,Home Appliances
+766,Product_766,Electronics
+767,Product_767,Electronics
+768,Product_768,Home Appliances
+769,Product_769,Clothing
+770,Product_770,Stationery
+771,Product_771,Clothing
+772,Product_772,Cosmetics
+773,Product_773,Cosmetics
+774,Product_774,Clothing
+775,Product_775,Clothing
+776,Product_776,Cosmetics
+777,Product_777,Cosmetics
+778,Product_778,Clothing
+779,Product_779,Cosmetics
+780,Product_780,Home Appliances
+781,Product_781,Stationery
+782,Product_782,Electronics
+783,Product_783,Home Appliances
+784,Product_784,Cosmetics
+785,Product_785,Cosmetics
+786,Product_786,Cosmetics
+787,Product_787,Home Appliances
+788,Product_788,Home Appliances
+789,Product_789,Cosmetics
+790,Product_790,Stationery
+791,Product_791,Clothing
+792,Product_792,Cosmetics
+793,Product_793,Cosmetics
+794,Product_794,Stationery
+795,Product_795,Electronics
+796,Product_796,Electronics
+797,Product_797,Clothing
+798,Product_798,Stationery
+799,Product_799,Electronics
+800,Product_800,Home Appliances
+801,Product_801,Cosmetics
+802,Product_802,Clothing
+803,Product_803,Clothing
+804,Product_804,Home Appliances
+805,Product_805,Electronics
+806,Product_806,Stationery
+807,Product_807,Stationery
+808,Product_808,Stationery
+809,Product_809,Stationery
+810,Product_810,Stationery
+811,Product_811,Cosmetics
+812,Product_812,Home Appliances
+813,Product_813,Stationery
+814,Product_814,Clothing
+815,Product_815,Stationery
+816,Product_816,Home Appliances
+817,Product_817,Home Appliances
+818,Product_818,Clothing
+819,Product_819,Clothing
+820,Product_820,Cosmetics
+821,Product_821,Electronics
+822,Product_822,Clothing
+823,Product_823,Cosmetics
+824,Product_824,Electronics
+825,Product_825,Clothing
+826,Product_826,Electronics
+827,Product_827,Cosmetics
+828,Product_828,Stationery
+829,Product_829,Electronics
+830,Product_830,Electronics
+831,Product_831,Cosmetics
+832,Product_832,Cosmetics
+833,Product_833,Clothing
+834,Product_834,Stationery
+835,Product_835,Clothing
+836,Product_836,Stationery
+837,Product_837,Cosmetics
+838,Product_838,Cosmetics
+839,Product_839,Home Appliances
+840,Product_840,Cosmetics
+841,Product_841,Home Appliances
+842,Product_842,Home Appliances
+843,Product_843,Home Appliances
+844,Product_844,Clothing
+845,Product_845,Cosmetics
+846,Product_846,Electronics
+847,Product_847,Clothing
+848,Product_848,Stationery
+849,Product_849,Clothing
+850,Product_850,Clothing
+851,Product_851,Cosmetics
+852,Product_852,Clothing
+853,Product_853,Electronics
+854,Product_854,Home Appliances
+855,Product_855,Stationery
+856,Product_856,Home Appliances
+857,Product_857,Electronics
+858,Product_858,Cosmetics
+859,Product_859,Home Appliances
+860,Product_860,Home Appliances
+861,Product_861,Home Appliances
+862,Product_862,Cosmetics
+863,Product_863,Electronics
+864,Product_864,Home Appliances
+865,Product_865,Cosmetics
+866,Product_866,Electronics
+867,Product_867,Home Appliances
+868,Product_868,Electronics
+869,Product_869,Home Appliances
+870,Product_870,Cosmetics
+871,Product_871,Home Appliances
+872,Product_872,Cosmetics
+873,Product_873,Cosmetics
+874,Product_874,Cosmetics
+875,Product_875,Home Appliances
+876,Product_876,Clothing
+877,Product_877,Home Appliances
+878,Product_878,Clothing
+879,Product_879,Electronics
+880,Product_880,Cosmetics
+881,Product_881,Stationery
+882,Product_882,Home Appliances
+883,Product_883,Stationery
+884,Product_884,Home Appliances
+885,Product_885,Home Appliances
+886,Product_886,Home Appliances
+887,Product_887,Stationery
+888,Product_888,Clothing
+889,Product_889,Stationery
+890,Product_890,Clothing
+891,Product_891,Electronics
+892,Product_892,Clothing
+893,Product_893,Electronics
+894,Product_894,Electronics
+895,Product_895,Stationery
+896,Product_896,Cosmetics
+897,Product_897,Electronics
+898,Product_898,Home Appliances
+899,Product_899,Home Appliances
+900,Product_900,Home Appliances
+901,Product_901,Stationery
+902,Product_902,Cosmetics
+903,Product_903,Electronics
+904,Product_904,Home Appliances
+905,Product_905,Clothing
+906,Product_906,Stationery
+907,Product_907,Clothing
+908,Product_908,Cosmetics
+909,Product_909,Home Appliances
+910,Product_910,Stationery
+911,Product_911,Clothing
+912,Product_912,Electronics
+913,Product_913,Electronics
+914,Product_914,Stationery
+915,Product_915,Home Appliances
+916,Product_916,Cosmetics
+917,Product_917,Electronics
+918,Product_918,Clothing
+919,Product_919,Home Appliances
+920,Product_920,Clothing
+921,Product_921,Home Appliances
+922,Product_922,Clothing
+923,Product_923,Home Appliances
+924,Product_924,Home Appliances
+925,Product_925,Electronics
+926,Product_926,Cosmetics
+927,Product_927,Stationery
+928,Product_928,Home Appliances
+929,Product_929,Home Appliances
+930,Product_930,Electronics
+931,Product_931,Electronics
+932,Product_932,Home Appliances
+933,Product_933,Stationery
+934,Product_934,Cosmetics
+935,Product_935,Stationery
+936,Product_936,Clothing
+937,Product_937,Home Appliances
+938,Product_938,Stationery
+939,Product_939,Home Appliances
+940,Product_940,Home Appliances
+941,Product_941,Clothing
+942,Product_942,Cosmetics
+943,Product_943,Stationery
+944,Product_944,Cosmetics
+945,Product_945,Cosmetics
+946,Product_946,Stationery
+947,Product_947,Stationery
+948,Product_948,Stationery
+949,Product_949,Clothing
+950,Product_950,Stationery
+951,Product_951,Cosmetics
+952,Product_952,Clothing
+953,Product_953,Electronics
+954,Product_954,Clothing
+955,Product_955,Stationery
+956,Product_956,Home Appliances
+957,Product_957,Stationery
+958,Product_958,Electronics
+959,Product_959,Cosmetics
+960,Product_960,Clothing
+961,Product_961,Clothing
+962,Product_962,Home Appliances
+963,Product_963,Cosmetics
+964,Product_964,Cosmetics
+965,Product_965,Cosmetics
+966,Product_966,Clothing
+967,Product_967,Electronics
+968,Product_968,Clothing
+969,Product_969,Clothing
+970,Product_970,Clothing
+971,Product_971,Home Appliances
+972,Product_972,Stationery
+973,Product_973,Cosmetics
+974,Product_974,Stationery
+975,Product_975,Electronics
+976,Product_976,Home Appliances
+977,Product_977,Home Appliances
+978,Product_978,Home Appliances
+979,Product_979,Cosmetics
+980,Product_980,Clothing
+981,Product_981,Stationery
+982,Product_982,Stationery
+983,Product_983,Stationery
+984,Product_984,Clothing
+985,Product_985,Stationery
+986,Product_986,Home Appliances
+987,Product_987,Electronics
+988,Product_988,Electronics
+989,Product_989,Electronics
+990,Product_990,Cosmetics
+991,Product_991,Stationery
+992,Product_992,Electronics
+993,Product_993,Clothing
+994,Product_994,Cosmetics
+995,Product_995,Home Appliances
+996,Product_996,Cosmetics
+997,Product_997,Electronics
+998,Product_998,Home Appliances
+999,Product_999,Home Appliances
+1000,Product_1000,Home Appliances
